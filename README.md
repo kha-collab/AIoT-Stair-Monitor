@@ -12,6 +12,13 @@ A Xiaomi Pad 5 records motion while an Arduino UNO streams ambient light and two
 [Android source](android/) · [Pulse estimator](android/Pulse.java) · [Model inference](android/Model.java) · [Chart code](figures.py) · [Earlier prototype](legacy.md)  
 [Android 原始碼](android/) · [脈搏估算](android/Pulse.java) · [模型推論](android/Model.java) · [繪圖程式](figures.py) · [早期原型](legacy.md)
 
+## Knowledge textbook / 跨領域知識教科書
+
+[**Read the full bilingual knowledge textbook / 閱讀完整雙語知識教科書**](theoretical-background/) — **13 technical chapters**, a general-reader guide, worked examples, clinical counterparts, physical equations, software internals, research methods and references.  
+涵蓋十三章技術篇、一般讀者篇、算例、臨床對應、物理公式、程式細節、研究方法及參考文獻。
+
+[General readers / 一般讀者](theoretical-background/general-population/) · [Technicians and students / 技術與學生](theoretical-background/technicians/) · [Glossary & exercises / 術語與練習](theoretical-background/technicians/chapters/13-glossary-and-exercises.md)
+
 ## 01 · Direction and counting / 方向分類與計步
 
 ![Stair trials 樓梯測試](figures/stairs.png)

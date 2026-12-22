@@ -3,6 +3,29 @@
 
 [Overview / 總覽](../) · [Public guide / 一般讀者篇](../general-population/)
 
+## Full interdisciplinary textbook / 完整跨領域技術教科書
+
+Each chapter introduces theory, derives relevant equations, connects them to the actual implementation, distinguishes clinical counterparts, and gives references or review questions. The sections below retain the numerical project summary.  
+各章介紹理論、推導相關公式，連結實際實作、區分臨床對應，並提供文獻或複習問題。後段保留專案數值摘要。
+
+1. [Systems engineering and metrology / 系統工程與計量](chapters/01-systems-and-measurement.md)
+2. [Anatomy and stair biomechanics / 解剖與樓梯生物力學](chapters/02-biomechanics.md)
+3. [Clinical falls and rehabilitation / 臨床跌倒與復健](chapters/03-clinical-falls.md)
+4. [Inertial sensor physics and motion features / 慣性感測與特徵](chapters/04-inertial-sensing.md)
+5. [Electronic circuits, ADC and photometry / 電路、ADC 與光度](chapters/05-electrical-and-light.md)
+6. [Cardiovascular physiology, PPG, SpO₂ / 循環生理、PPG 與血氧](chapters/06-cardiovascular-optics.md)
+7. [DSP, filtering and spectral algorithms / 數位訊號、濾波及頻譜](chapters/07-digital-signal-processing.md)
+8. [Embedded systems and communications / 嵌入式及通訊](chapters/08-firmware-and-communication.md)
+9. [Android, AIoT, databases, security and human factors / Android、物聯網、資料庫、資安及人因](chapters/09-android-and-iot.md)
+10. [Epidemiology, encoding and machine learning / 流行病學、編碼及機器學習](chapters/10-machine-learning.md)
+11. [Biostatistics and validation metrics / 生物統計及確效指標](chapters/11-biostatistics.md)
+12. [Research design, quality and ethics / 研究設計、品質及倫理](chapters/12-validation-and-ethics.md)
+13. [Glossary, formulas and solved exercises / 術語、公式與解答](chapters/13-glossary-and-exercises.md)
+
+[Reference shelf / 參考文獻](chapters/references.md) · [General reader lessons / 一般讀者入門課](../general-population/)
+
+## Original project evidence summary / 原專案證據摘要
+
 The Android prototype runs three analyses with different units of observation. Keep the identifiers and denominators separate throughout analysis. The repository reports no linked prospective stair-fall outcome study.  
 Android 原型執行三種分析，各有不同的觀察單位。分析時應分別管理識別碼與分母。儲存庫尚未報告連結樓梯行程與未來跌倒事件的前瞻研究。
 
